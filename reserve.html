@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wasalni - حجز المقاعد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo-mark" aria-hidden="true">
+                <img src="images/logo.jpeg" height="56" width="56">
+            </div>
+            <div>
+                <p class="eyebrow">شبكة النقل الوطنية</p>
+                <h1>Wasalni</h1>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html#offers">العروض</a>
+            <a href="index.html#routes">الخطوط</a>
+            <a href="contact.html">اتصل بنا</a>
+            <a href="index.html#rez" class="pill">حجز سريع</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="section page__header">
+            <div>
+                <p class="eyebrow">حجز المقاعد</p>
+                <h2 id="trip-title">تأكيد رحلتك على اللواج (9 مقاعد شاملة السائق)</h2>
+                <p class="lede" id="trip-meta">جارٍ تحميل تفاصيل الرحلة...</p>
+                <div class="chips">
+                    <span class="chip">خط مباشر</span>
+                  
+                </div>
+            </div>
+            <div class="card search-summary">
+                <p class="eyebrow">الرحلة</p>
+                <div class="summary-row">
+                    <span>الانطلاق</span><strong id="from-label">—</strong>
+                </div>
+                <div class="summary-row">
+                    <span>الوجهة</span><strong id="to-label">—</strong>
+                </div>
+                <div class="summary-row">
+                    <span>التاريخ</span><strong id="date-label">—</strong>
+                </div>
+                <div class="summary-row">
+                    <span>الوقت</span><strong id="time-label">—</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="section driver-section">
+            <div class="card driver-card">
+                <div class="driver-avatar">
+                    <img id="driver-avatar" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=300&q=80" alt="صورة السائق" loading="lazy">
+                </div>
+                <div class="driver-meta">
+                    <p class="eyebrow">سائق الرحلة</p>
+                    <h3 id="driver-name">—</h3>
+                    <p class="muted" id="driver-rating">التقييم: —</p>
+                    <p class="muted" id="driver-reg">رقم اللواج: —</p>
+                    <p class="muted" id="driver-info">—</p>
+                </div>
+                <div class="driver-actions">
+                    <span class="badge info" id="driver-experience">—</span>
+                    <a class="primary-btn" href="">اتصال سريع</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section seat-section">
+            <div class="card seat-card">
+                <div class="card__header">
+                    <div>
+                        <p class="eyebrow">اختيار المقاعد</p>
+                        <h3>اختر المقاعد المناسبة لك</h3>
+                    </div>
+                    <div class="seat-legend">
+                        <span><span class="seat-dot available"></span>متاح</span>
+                        <span><span class="seat-dot selected"></span>محدد</span>
+                        <span><span class="seat-dot booked"></span>محجوز</span>
+                    </div>
+                </div>
+
+                <div id="seat-map" class="seat-map"></div>
+            </div>
+
+            <div class="card summary-card">
+                <p class="eyebrow">ملخص الحجز</p>
+                <div class="summary-row">
+                    <span>المقاعد المختارة</span>
+                    <strong id="selected-seats">---</strong>
+                </div>
+                <div class="summary-row">
+                    <span>السعر التقديري</span>
+                    <strong id="price-total">—</strong>
+                </div>
+                <p class="hint">السائق محسوب ضمن 9 مقاعد؛ المقاعد المتاحة للحجز حتى 8.</p>
+                <button id="confirm-btn" class="primary-btn">تأكيد الحجز</button>
+                <p class="hint">يمكنك الإلغاء مجاناً قبل 24 ساعة.</p>
+                <div id="msg" class="toast" role="status" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="card">
+                <p class="eyebrow">طرق الحجز</p>
+                <h3>اختر الطريقة الأنسب لك</h3>
+                <div class="reservation-ways">
+                    <div>
+                        <strong>حجز فوري عبر الموقع</strong>
+                        <p class="muted">ادفع عند الانطلاق أو عبر محفظة رقمية مدعومة.</p>
+                    </div>
+                    <div>
+                        <strong>نقطة بيع/محطة</strong>
+                        <p class="muted">أكد الحجز في المحطة وأبرز رمز الحجز للسائق.</p>
+                    </div>
+                    <div>
+                        <strong>اتصال بالسائق</strong>
+                        <p class="muted">شارك رمز الحجز لتثبيت مقعدك قبل الوصول.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <h4>Wasalni</h4>
+            <p>شبكة نقل موثوقة تربط المدن والضواحي في تجربة واحدة سهلة.</p>
+        </div>
+        <div class="footer__links">
+            <a href="index.html#offers">المزايا</a>
+            <a href="index.html#routes">الخطوط</a>
+            <a href="index.html#why">الدعم</a>
+            <a href="index.html#rez">حجز</a>
+            <a href="contact.html">اتصل بنا</a>
+        </div>
+        <p class="copyright">© WASALNI BY Youssef Bentaleb</p>
+    </footer>
+
+    <script src="js/reserve.js"></script>
+</body>
+</html>

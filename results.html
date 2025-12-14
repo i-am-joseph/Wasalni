@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wasalni - نتائج البحث</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo-mark" aria-hidden="true">
+                  <img src="images/logo.jpeg" height="56" width="56">
+            </div>
+            <div>
+                <p class="eyebrow">شبكة النقل الوطنية</p>
+                <h1>WASALNI</h1>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html#offers">العروض</a>
+            <a href="index.html#routes">الخطوط</a>
+            <a href="contact.html">اتصل بنا</a>
+            <a href="index.html#rez" class="pill">حجز سريع</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="section page__header">
+            <div>
+                <p class="eyebrow">نتائج البحث</p>
+                <h2 id="search-title">رحلاتك اليوم</h2>
+                <p class="lede" id="search-subtitle">يتم تحميل التفاصيل...</p>
+                <div class="chips" id="filters">
+                    <button class="chip-filter active" data-filter="all">الكل</button>
+                    <button class="chip-filter" data-filter="morning">صباح</button>
+                    <button class="chip-filter" data-filter="evening">مساء</button>
+                    <button class="chip-filter" data-filter="express">سريع</button>
+                </div>
+            </div>
+            <div class="card search-summary" id="summary-card">
+                <p class="eyebrow">تفاصيل الرحلة</p>
+                <div class="summary-row">
+                    <span>الانطلاق</span><strong id="from-label">—</strong>
+                </div>
+                <div class="summary-row">
+                    <span>الوجهة</span><strong id="to-label">—</strong>
+                </div>
+                <div class="summary-row">
+                    <span>التاريخ</span><strong id="date-label">—</strong>
+                </div>
+                <div class="summary-row">
+                    <span>عدد المقاعد</span><strong id="pax-label">—</strong>
+                </div>
+                <a class="link" href="index.html">تعديل البحث</a>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section__head">
+                <div>
+                    <p class="eyebrow">رحلات متاحة</p>
+                    <h3>اختر المسار المناسب لك</h3>
+                </div>
+                <div class="badge info" id="count-badge">0 رحلة</div>
+            </div>
+
+            <div class="results-grid" id="results"></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <h4>Wasalni</h4>
+            <p>شبكة نقل موثوقة تربط المدن والضواحي في تجربة واحدة سهلة.</p>
+        </div>
+        <div class="footer__links">
+            <a href="index.html#offers">المزايا</a>
+            <a href="index.html#routes">الخطوط</a>
+            <a href="index.html#why">الدعم</a>
+            <a href="index.html#rez">حجز</a>
+            <a href="contact.html">اتصل بنا</a>
+        </div>
+        <p class="copyright">© WASALNI BY Youssef Bentaleb</p>
+    </footer>
+
+    <script src="js/results.js"></script>
+</body>
+</html>

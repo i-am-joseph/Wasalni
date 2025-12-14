@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wasalni - اتصل بنا</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo-mark" aria-hidden="true">
+                  <img src="images/logo.jpeg" height="56" width="56">
+            </div>
+            <div>
+                <p class="eyebrow">شبكة النقل الوطنية</p>
+                <h1>Wasalni</h1>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="index.html">الرئيسية</a>
+            <a href="index.html#offers">العروض</a>
+            <a href="index.html#routes">الخطوط</a>
+            <a href="contact.html">اتصل بنا</a>
+            <a href="index.html#rez" class="pill">حجز سريع</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="section page__header">
+            <div>
+                <p class="eyebrow">الدعم والمبيعات</p>
+                <h2>كيف يمكن لفريق Wasalni مساعدتك؟</h2>
+                <p class="lede">نحن متواجدون 24/7 عبر الهاتف، البريد، أو رسالة قصيرة. شاركنا تفاصيل رحلتك أو شراكتك لنعود إليك بسرعة.</p>
+                <div class="chips">
+                    <span class="chip">دعم الركاب</span>
+                    <span class="chip">شركات & فرق</span>
+                    <span class="chip">اقتراحات المسارات</span>
+                </div>
+            </div>
+            <div class="card contact-card">
+                <div class="card__header">
+                    <div>
+                        <p class="eyebrow">نموذج سريع</p>
+                        <h3>راسل فريق Wasalni</h3>
+                    </div>
+                    <span class="badge info">رد خلال 1 ساعة</span>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <label for="name">الاسم الكامل</label>
+                    <input id="name" name="name" type="text" placeholder="مثال: سارة الزواري" required>
+
+                    <label for="email">البريد الإلكتروني</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+                    <label for="phone">رقم الهاتف</label>
+                    <input id="phone" name="phone" type="tel" placeholder="+216 55 555 555">
+
+                    <label for="message">كيف يمكننا مساعدتك؟</label>
+                    <textarea id="message" name="message" rows="5" placeholder="اكتب سؤالك أو تفاصيل الرحلة المطلوبة" required></textarea>
+
+                    <button type="submit" class="primary-btn">إرسال الرسالة</button>
+                    <p class="hint">نحمي بياناتك ولن نشاركها مع أطراف أخرى.</p>
+                    <div id="contact-msg" class="toast" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+
+        <section class="section contact-grid">
+            <div class="card">
+                <p class="eyebrow">هاتف</p>
+                <h4>الدعم الهاتفي</h4>
+                <p class="muted">+216 70 000 000</p>
+                <p class="muted">كل الأيام 24/7</p>
+            </div>
+            <div class="card">
+                <p class="eyebrow">البريد</p>
+                <h4>support@wasalni.tn</h4>
+                <p class="muted">نرد خلال ساعة في أوقات العمل</p>
+            </div>
+            <div class="card">
+                <p class="eyebrow">المكتب</p>
+                <h4>شارع الحبيب بورقيبة، تونس</h4>
+                <p class="muted">زيارات حسب موعد مسبق</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div>
+            <h4>Wasalni</h4>
+            <p>شبكة نقل موثوقة تربط المدن والضواحي في تجربة واحدة سهلة.</p>
+        </div>
+        <div class="footer__links">
+            <a href="index.html#offers">المزايا</a>
+            <a href="index.html#routes">الخطوط</a>
+            <a href="index.html#why">الدعم</a>
+            <a href="index.html#rez">حجز</a>
+        </div>
+      <p class="copyright">© WASALNI BY Youssef Bentaleb</p>
+    </footer>
+
+    <script src="js/contact.js"></script>
+</body>
+</html>

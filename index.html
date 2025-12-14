@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Wasalni - شبكة النقل الذكية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo-mark" aria-hidden="true">
+                  <img src="images/logo.jpeg" height="56" width="56">
+            </div>
+            <div>
+                <p class="eyebrow">شبكة النقل الوطنية</p>
+                <h1>WASALNI</h1>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="#offers">العروض</a>
+            <a href="#routes">الخطوط</a>
+            <a href="#why">لماذا نحن</a>
+            <a href="contact.html">اتصل بنا</a>
+            <a href="#rez" class="pill">حجز سريع</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__content">
+                <div class="eyebrow">رحلات حضرية و بين المدن</div>
+                <h2>انقل فريقك أو عائلتك بأمان وسرعة</h2>
+                <p class="lede">
+                    احجز مقعدك في ثوانٍ مع تتبع فوري للحافلات، اختيار المقاعد، وطرق مدروسة تجعل كل رحلة أسهل.
+                </p>
+                <div class="hero__chips">
+                    <span>حجوزات فورية</span>
+                    <span>تغطية 26 ولاية</span>
+                    <span>مواعيد دقيقة</span>
+                </div>
+                <div class="stats">
+                    <div class="stat">
+                        <strong>+1200</strong>
+                        <small>رحلة يومياً</small>
+                    </div>
+                    <div class="stat">
+                        <strong>98٪</strong>
+                        <small>رضا المسافرين</small>
+                    </div>
+                    <div class="stat">
+                        <strong>24/7</strong>
+                        <small>دعم مباشر</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card search-card" id="rez">
+                <div class="card__header">
+                    <div>
+                        <p class="eyebrow">حجز متقدم</p>
+                        <h3>اختر رحلتك الآن</h3>
+                    </div>
+                </div>
+                <form action="results.html" class="search-box">
+                    <label for="from">نقطة الانطلاق</label>
+                    <input id="from" type="text" name="from" placeholder="مثال: تونس" list="governorates" required>
+
+                    <label for="to">الوجهة</label>
+                    <input id="to" type="text" name="to" placeholder="مثال: سوسة" list="governorates" required>
+
+                    <div class="grid-2">
+                    <div>
+                            <label for="date">تاريخ الرحلة</label>
+                            <input id="date" type="date" name="date" required>
+                        </div>
+                        <div>
+                            <label for="passengers">عدد المقاعد</label>
+                            <input id="passengers" type="number" name="p" min="1" max="8" value="1">
+                        </div>
+                    </div>
+
+                    <input type="hidden" name="role" id="role-field" value="guest">
+                    <button type="submit" class="primary-btn">ابحث عن رحلة</button>
+                    <p class="hint">إلغاء مجاني قبل 24 ساعة من موعد الانطلاق.</p>
+                </form>
+                <datalist id="governorates">
+                    <option value="تونس"></option>
+                    <option value="أريانة"></option>
+                    <option value="بن عروس"></option>
+                    <option value="منوبة"></option>
+                    <option value="نابل"></option>
+                    <option value="زغوان"></option>
+                    <option value="بنزرت"></option>
+                    <option value="باجة"></option>
+                    <option value="جندوبة"></option>
+                    <option value="الكاف"></option>
+                    <option value="سليانة"></option>
+                    <option value="القيروان"></option>
+                    <option value="القصرين"></option>
+                    <option value="سيدي بوزيد"></option>
+                    <option value="صفاقس"></option>
+                    <option value="المهدية"></option>
+                    <option value="المنستير"></option>
+                    <option value="سوسة"></option>
+                    <option value="قابس"></option>
+                    <option value="مدنين"></option>
+                    <option value="تطاوين"></option>
+                    <option value="قبلي"></option>
+                    <option value="توزر"></option>
+                    <option value="قفصة"></option>
+                </datalist>
+            </div>
+            <div class="hero__visual card">
+                <img src="images/lowagat.jpg" alt="رحلة لواج حديثة" loading="lazy">
+                <div class="visual-overlay">
+                    <p class="eyebrow">لواجات مجهزة</p>
+                    <h4>راحة ومساحة كافية للركاب</h4>
+                    <p class="muted">مقاعد قابلة للاختيار، تتبع مباشر، وسائقون موثوقون.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="offers">
+            <div class="section__head">
+                <div>
+                    <p class="eyebrow">مزايا</p>
+                    <h3>خدمة مصممة للنقل الحديث</h3>
+                </div>
+            </div>
+            <div class="cards-grid">
+                <div class="card feature">
+                    <h4>تتبع مباشر</h4>
+                    <p>شاهد موقع الحافلة لحظة بلحظة مع إشعارات الوصول وتأخيرات الطريق.</p>
+                </div>
+                <div class="card feature">
+                    <h4>اختيار المقاعد</h4>
+                    <p>خريطة مقاعد تفاعلية تسمح لك بالحجز بجانب من تحب أو اختيار الصف الهادئ.</p>
+                </div>
+                <div class="card feature">
+                    <h4>رحلات مميزة</h4>
+                    <p>مقاعد واسعة في الخطوط بين المدن ذات الطلب العالي.</p>
+                </div>
+                <div class="card feature">
+                    <h4>طرق ذكية</h4>
+                    <p>مسارات محسنة حسب حركة المرور لحفظ الوقت وتجنب الاختناقات.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="routes">
+            <div class="section__head">
+                <div>
+                    <p class="eyebrow">خطوط مختارة</p>
+                    <h3>أسرع المسارات هذا الأسبوع</h3>
+                </div>
+            </div>
+            <div class="routes">
+                <div class="route">
+                    <div>
+                        <strong>تونس → سوسة</strong>
+                        <p>رحلات كل 30 دقيقة | متوسط 1س 20د</p>
+                    </div>
+                    
+                </div>
+                <div class="route">
+                    <div>
+                        <strong>صفاقس → قابس</strong>
+                        <p>رحلات صباحية ومسائية | خدمات أعمال</p>
+                    </div>
+                </div>
+                <div class="route">
+                    <div>
+                        <strong>بنزرت → تونس</strong>
+                        <p> خصم 10٪ للطلاب</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="why">
+            <div class="section__head">
+                <div>
+                    <p class="eyebrow">موثوقية</p>
+                    <h3>جداول دقيقة وتواصل لحظي</h3>
+                </div>
+            </div>
+            <div class="grid-2 alt">
+                <div class="card highlight">
+                    <h4>تنبيهات لحظية</h4>
+                    <p>استقبل تحديثات على البريد أو الرسائل القصيرة عند تغيير البوابة أو الجدول.</p>
+                </div>
+                <div class="card highlight">
+                    <h4>دعم 24/7</h4>
+                    <p>فريق متخصص يرافقك قبل وأثناء وبعد الرحلة مع أدوات إدارة جماعية للشركات.</p>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <footer class="footer">
+        <div>
+            <h4>WASALNI</h4>
+            <p>شبكة نقل موثوقة تربط المدن والضواحي في تجربة واحدة سهلة.</p>
+        </div>
+        <div class="footer__links">
+            <a href="#offers">المزايا</a>
+            <a href="#routes">الخطوط</a>
+            <a href="#why">الدعم</a>
+            <a href="#rez">حجز</a>
+            <a href="contact.html">اتصل بنا</a>
+        </div>
+        <p class="copyright">© WASALNI BY Youssef Bentaleb</p>
+    </footer>
+
+  
+</body>
+</html>
